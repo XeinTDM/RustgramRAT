@@ -1,0 +1,14 @@
+[package]
+name = "bot"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+core_crate = { path = "../core_crate" }
+commands = { path = "../commands" }
+tokio.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+teloxide.workspace = true
+async-trait.workspace = true

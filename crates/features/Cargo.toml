@@ -1,0 +1,22 @@
+[package]
+name = "features"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+core_crate = { path = "../core_crate" }
+anyhow.workspace = true
+tracing.workspace = true
+tokio.workspace = true
+async-trait.workspace = true
+rdev.workspace = true
+sysinfo.workspace = true
+arboard = "3.6.1"
+regex = "1.12.3"
+libc = "0.2.186"
+winapi = { version = "0.3.9", features = ["memoryapi", "libloaderapi", "winnt", "basetsd"] }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+winreg.workspace = true
+windows = { workspace = true, features = ["Win32_System_Diagnostics_Debug", "Win32_Foundation", "Win32_System_Threading", "Win32_Storage_FileSystem"] }

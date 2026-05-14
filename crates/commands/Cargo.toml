@@ -1,0 +1,13 @@
+[package]
+name = "commands"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+core_crate = { path = "../core_crate" }
+services = { path = "../services" }
+features = { path = "../features" }
+async-trait.workspace = true
+anyhow.workspace = true
+tracing.workspace = true

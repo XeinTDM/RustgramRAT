@@ -1,0 +1,21 @@
+[package]
+name = "cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+bot = { path = "../crates/bot" }
+core_crate = { path = "../crates/core_crate" }
+services = { path = "../crates/services" }
+features = { path = "../crates/features" }
+commands = { path = "../crates/commands" }
+tokio.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing-subscriber = "0.3.23"
+
+[target.'cfg(target_os = "windows")'.dependencies]
+windows = { workspace = true, features = ["Win32_Foundation", "Win32_System_Threading"] }
